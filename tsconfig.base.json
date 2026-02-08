@@ -1,0 +1,57 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "baseUrl": ".",
+    "declaration": false,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "lib": [
+      "ESNext",
+      "DOM"
+    ],
+    "module": "esnext",
+    "moduleResolution": "Node",
+    "rootDir": ".",
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "sourceMap": true,
+    "target": "es2015",
+    "paths": {
+      "@opendashboard-inc/integration-core": [
+        "packages/core"
+      ],
+      "@opendashboard-inc/integration-core-api": [
+        "packages/core-api"
+      ],
+      "@opendashboard-inc/integration-core-ui": [
+        "packages/core-ui"
+      ],
+      "@opendashboard-inc/integration-testing-api": [
+        "packages/testing-api"
+      ],
+      "@opendashboard-inc/integration-testing-ui": [
+        "packages/testing-ui"
+      ]
+    }
+  },
+  "include": [
+    "integration",
+    "test-runner.ts"
+  ],
+  "references": [
+    {
+      "path": "packages/core"
+    },
+    {
+      "path": "packages/core-api"
+    },
+    {
+      "path": "packages/testing-api"
+    }
+  ],
+  "exclude": [
+    "node_modules",
+    "tmp"
+  ]
+}

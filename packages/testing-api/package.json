@@ -1,0 +1,40 @@
+{
+  "name": "@opendashboard-inc/integration-testing-api",
+  "version": "1.0.26",
+  "type": "commonjs",
+  "main": "src/index.ts",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "dependencies": {
+    "@opendashboard-inc/integration-core": "workspace:*",
+    "@opendashboard-inc/integration-core-api": "workspace:*",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "isolated-vm": "^5.0.4",
+    "sqlite3": "^5.1.7",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "nodemon": "^3.1.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "pnpm clean && tsc -p tsconfig.build.json",
+    "prepack": "pnpm build",
+    "dev": "nodemon",
+    "check-env": "tsx src/check-env.ts"
+  },
+  "files": [
+    "dist"
+  ]
+}

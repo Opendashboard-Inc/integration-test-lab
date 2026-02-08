@@ -1,0 +1,14 @@
+{
+  "name": "@opendashboard-inc/integration-youtube",
+  "version": "0.0.2",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "@opendashboard-inc/integration-core": "workspace:*",
+    "form-data": "^4.0.2"
+  },
+  "scripts": {
+    "dev": "tsx index.ts",
+    "build": "tsx ../../scripts/build-integration.ts"
+  }
+}

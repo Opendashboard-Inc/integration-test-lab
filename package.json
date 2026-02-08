@@ -1,0 +1,41 @@
+{
+  "name": "opendashboard-integration-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "check-integrations": "tsx scripts/check-integrations.ts",
+    "build": "pnpm run build-integrations",
+    "build-core": "pnpm install && pnpm --filter @opendashboard-inc/integration-core run build",
+    "build-all": "pnpm run build-core && pnpm check-integrations && pnpm -r run build",
+    "build-integrations": "pnpm run build-core && pnpm check-integrations && pnpm --filter \"./integration/*\" run build",
+    "deploy-old": "pm2 reload opendashboard-api && pm2 reload opendashboard-email-service",
+    "deploy": " ",
+    "testing-ui": "pnpm --filter @opendashboard-inc/integration-testing-ui  run dev",
+    "testing-api": "pnpm --filter @opendashboard-inc/integration-testing-api  run dev",
+    "dev-core-ui-api-watch-old": "",
+    "dev-core-ui-api-watch": "concurrently \"pnpm --filter @opendashboard-inc/integration-core run dev --watch\" \"pnpm --filter @opendashboard-inc/integration-core-ui run dev --watch\" \"pnpm --filter @opendashboard-inc/integration-core-api run dev --watch\"",
+    "dev": "concurrently \"pnpm -r run dev\"",
+    "release": "changeset version && pnpm install && changeset publish"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.7.0",
+  "dependencies": {
+    "@changesets/cli": "^2.28.1",
+    "@types/node": "^22.13.14",
+    "fs": "0.0.1-security",
+    "path": "^0.12.7",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "pnpm": "10.7.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3"
+  }
+}

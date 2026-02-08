@@ -1,0 +1,17 @@
+{
+  "name": "@opendashboard-inc/integration-dogapi",
+  "description": "DogAPI integration for Opendashboard",
+  "version": "0.0.19",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "@opendashboard-inc/integration-core": "workspace:*"
+  },
+  "scripts": {
+    "dev": "tsx index.ts",
+    "build-old": "tsup index.ts --format cjs,esm --dts --out-dir ../../dist/integration/dogapi",
+    "build-d": "tsup *.ts --format esm,cjs --dts --tsconfig tsconfig.build.json",
+    "build-3": "tsc -p tsconfig.build.json",
+    "build": "tsx ../../scripts/build-integration.ts"
+  }
+}

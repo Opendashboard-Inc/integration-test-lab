@@ -1,0 +1,11 @@
+packages:
+  - core
+  - core-api
+  - packages/*
+  - integration/*
+ignoredBuiltDependencies:
+  - better-sqlite3
+onlyBuiltDependencies:
+  - esbuild
+  - isolated-vm
+  - sqlite3

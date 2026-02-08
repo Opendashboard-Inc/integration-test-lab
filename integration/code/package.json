@@ -1,0 +1,14 @@
+{
+  "name": "@opendashboard-inc/integration-code",
+  "version": "0.0.3",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "@opendashboard-inc/integration-core": "workspace:*",
+    "isolated-vm": "^5.0.4"
+  },
+  "scripts": {
+    "dev": "tsx index.ts",
+    "build": "tsx ../../scripts/build-integration.ts  && pnpm add isolated-vm@5.0.4 --ignore-workspace-root-check --prefix ../../dist"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@opendashboard-inc/integration-tavily",
+  "version": "0.0.19",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "@opendashboard-inc/integration-core": "workspace:*"
+  },
+  "scripts": {
+    "dev": "tsx index.ts",
+    "build": "tsx ../../scripts/build-integration.ts"
+  }
+}

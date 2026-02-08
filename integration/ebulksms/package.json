@@ -1,0 +1,14 @@
+{
+  "name": "@opendashboard-inc/integration-ebulksms",
+  "version": "0.0.19",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "@opendashboard-inc/integration-core": "workspace:*",
+    "uuid": "^11.1.0"
+  },
+  "scripts": {
+    "dev": "tsx index.ts",
+    "build": "tsx ../../scripts/build-integration.ts"
+  }
+}

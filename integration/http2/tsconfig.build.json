@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "declaration": true,
+    "outDir": "../../dist/integration/http2",
+    "composite": false
+  },
+  "include": ["./**/*.ts", "./index.ts"],
+  "exclude": ["dist", "node_modules", "**/*.test.ts"]
+}

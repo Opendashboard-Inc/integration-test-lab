@@ -1,0 +1,13 @@
+{
+  "name": "@opendashboard-inc/integration-instagram",
+  "version": "0.0.4",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "@opendashboard-inc/integration-core": "workspace:*"
+  },
+  "scripts": {
+    "dev": "tsx index.ts",
+    "build": "tsx ../../scripts/build-integration.ts"
+  }
+}
